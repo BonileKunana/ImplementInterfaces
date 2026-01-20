@@ -1,0 +1,14 @@
+C:\Users\bonile.kunana\TrainingProjects\ImplementInterfaces\bin\Debug\net10.0\ImplementInterfaces.exe
+C:\Users\bonile.kunana\TrainingProjects\ImplementInterfaces\bin\Debug\net10.0\ImplementInterfaces.deps.json
+C:\Users\bonile.kunana\TrainingProjects\ImplementInterfaces\bin\Debug\net10.0\ImplementInterfaces.runtimeconfig.json
+C:\Users\bonile.kunana\TrainingProjects\ImplementInterfaces\bin\Debug\net10.0\ImplementInterfaces.dll
+C:\Users\bonile.kunana\TrainingProjects\ImplementInterfaces\bin\Debug\net10.0\ImplementInterfaces.pdb
+C:\Users\bonile.kunana\TrainingProjects\ImplementInterfaces\obj\Debug\net10.0\ImplementInterfaces.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bonile.kunana\TrainingProjects\ImplementInterfaces\obj\Debug\net10.0\ImplementInterfaces.AssemblyInfoInputs.cache
+C:\Users\bonile.kunana\TrainingProjects\ImplementInterfaces\obj\Debug\net10.0\ImplementInterfaces.AssemblyInfo.cs
+C:\Users\bonile.kunana\TrainingProjects\ImplementInterfaces\obj\Debug\net10.0\ImplementInterfaces.csproj.CoreCompileInputs.cache
+C:\Users\bonile.kunana\TrainingProjects\ImplementInterfaces\obj\Debug\net10.0\ImplementInterfaces.dll
+C:\Users\bonile.kunana\TrainingProjects\ImplementInterfaces\obj\Debug\net10.0\refint\ImplementInterfaces.dll
+C:\Users\bonile.kunana\TrainingProjects\ImplementInterfaces\obj\Debug\net10.0\ImplementInterfaces.pdb
+C:\Users\bonile.kunana\TrainingProjects\ImplementInterfaces\obj\Debug\net10.0\ImplementInterfaces.genruntimeconfig.cache
+C:\Users\bonile.kunana\TrainingProjects\ImplementInterfaces\obj\Debug\net10.0\ref\ImplementInterfaces.dll
